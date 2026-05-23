@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CK Creations</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#fff7f7;
+      color:#6b4b4b;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#ffeaea;
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    .logo{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #d4a373;
+  background:white;
+  padding:5px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+    header p{
+      margin-top:15px;
+      font-size:18px;
+      color:#c58b8b;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      background:white;
+      padding:15px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#c58b8b;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#b56f7f;
+    }
+
+    /* HERO */
+
+    .home{
+      text-align:center;
+      padding:70px 20px;
+    }
+
+    .home h2{
+      font-size:42px;
+      margin-bottom:15px;
+      color:#c58b8b;
+    }
+
+    .home p{
+      max-width:650px;
+      margin:auto;
+      line-height:1.8;
+      font-size:17px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:14px 32px;
+      background:#d9a5a5;
+      color:white;
+      border-radius:30px;
+      text-decoration:none;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .btn:hover{
+      background:#c58b8b;
+    }
+
+    /* PRODUCTS */
+
+    .products{
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    .products h2{
+      margin-bottom:45px;
+      font-size:38px;
+      color:#c58b8b;
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:22px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+      overflow:hidden;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:18px;
+      height:240px;
+      object-fit:cover;
+      transition:0.4s;
+    }
+
+    .card:hover img{
+      transform:scale(1.05);
+    }
+
+    .card h3{
+      margin-top:18px;
+      color:#c58b8b;
+      font-size:24px;
+    }
+
+    /* ORDER */
+
+    .order{
+      background:#ffeaea;
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    .order h2{
+      margin-bottom:20px;
+      font-size:38px;
+      color:#c58b8b;
+    }
+
+    .order p{
+      margin-bottom:25px;
+      font-size:17px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:white;
+      margin-top:40px;
+      color:#999;
+      font-size:15px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      nav{
+        flex-wrap:wrap;
+        gap:15px;
+      }
+
+      .home h2{
+        font-size:32px;
+      }
+
+      .products h2,
+      .order h2{
+        font-size:30px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <!-- YOUR LOGO IMAGE -->
+    <img src="ck.png" class="logo" alt="CK Logo">
+
+    <p>Handmade Resin Art Creations ✨</p>
+
+  </header>
+
+  <!-- NAVBAR -->
+
+  <nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#order">Order</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="home" id="home" >
+
+    <h2>Made With Love & Creativity 💖</h2>
+
+    <p>
+      Customized resin art products including keychain, 
+      frames, trays, jewelry, gifts and more.
+      Every creation is handmade with love and premium finishing.
+    </p>
+
+    <!-- INSTAGRAM BUTTON -->
+    <a href="https://instagram.com/the_mould_story04"
+       target="_blank"
+       class="btn">
+       Order on Instagram
+    </a>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="products" id="products">
+
+    <h2>Our Products 🌸</h2>
+
+    <div class="product-grid">
+
+      <div class="card">
+  <img src="keychain.jpg" alt="">
+  <h3>Resin Keychains</h3>
+</div>
+
+<div class="card">
+  <img src="nameboard.jpg" alt="">
+  <h3>Name Boards</h3>
+</div>
+
+<div class="card">
+  <img src="frame.jpg" alt="">
+  <h3>Resin Frames</h3>
+</div>
+
+<div class="card">
+  <img src="gifts.jpg" alt="">
+  <h3>Gift Hampers</h3>
+</div>
+</div>
+
+      
+
+  </section>
+
+  <!-- ORDER SECTION -->
+
+  <section class="order" id="order">
+
+    <h2>Ready To Order? 💌</h2>
+
+    <p>
+      Click below to place your custom order directly on Instagram ✨
+    </p>
+
+    <a href="https://instagram.com/the_mould_story04"
+       target="_blank"
+       class="btn">
+       Open Instagram
+    </a>
+
+  </section>
+
+  <section class="order" id="contact">
+
+  <h2>Contact Us 💖</h2>
+
+  <p>📷 Instagram: @the_mould_story04 </p>
+
+   <p>📍 Andhra Pradesh, Amalapuram, India</p>
+
+  <a href="https://instagram.com/the_mould_story04"
+     target="_blank"
+     class="btn">
+     Visit Instagram
+  </a>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 CK Creations | Handmade with Love 💖
+    Designed & Developed by Alekhya ✨
+  </footer>
+
+</body>
+</html>
